@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gen</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+        .all{
+            width: 100vw;
+            height: 100vh;
+            padding: 0;
+            margin: 0;
+        }
+        .one{
+            display: flex;
+            border-bottom: 2px solid #648BB8;
+        }
+        .one_left{
+            width: 80%;
+            height: 134px;
+            padding: 30px;
+            border-right: 2px solid #648BB8;
+            display: flex;
+        }
+        .image{
+            width: 50px;
+            height: 50px;
+            border: 2px solid #648BB8;
+            border-radius: 50%;
+            text-align: center;
+            background-color: white;
+           
+            
+        }
+        .image i{
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+        }
+        .name{
+            width: 200px;
+            height: 50px;
+            background-color: #648BB8;
+            border-radius: 30px;
+            margin-left: 20px; 
+            padding: 10px;
+            text-align: center;
+        }
+        .name a{
+            text-decoration: none;
+            font-size: 25px;
+            padding: 30px;
+            color: white;
+           
+            
+        }
+        .logout i{
+            
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+        }
+        .noti i{
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+            font-weight: 500px;
+        }
+        .question i{
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+            font-weight: 500px;
+            
+        }
+        .home i{
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+            font-weight: 500px;
+        }
+        .one_right{
+            padding: 10px;
+            display: flex;
+            width: 20%;
+        }
+        .prg{
+            width: 60%;
+        }
+        .prg p{
+            font-size: 30px;
+            padding: 20px;
+            color: #648BB8;
+        }
+        .logo{
+            width: 40%;
+        }
+        .logo img{
+            height: 90px;
+            margin: 10px;
+        }
+        .tow_main{ 
+            display: flex;
+            flex-direction: row;
+        }
+        .tow_left{
+            display: flex;
+            flex-direction: column;
+        }
+        .tow_left{
+            width: 80%;
+            border-right: 2px solid #648BB8;
+            /* background-color: red; */
+            height: 600px;
+        }
+        .notif p{
+            background-color: white;
+           position: relative;
+           left: 60%;
+           margin: 10px;
+           font-size: 25px;
+           padding: 15px;
+           color: #648BB8;
+        }
+        .notif_l p{
+            background-color: white;
+           position: relative;
+           left: 63%;
+           margin: 10px;
+           font-size: 25px;
+           padding: 15px;
+           color: #648BB8;
+        }
+        .notif input[type="text"]{
+            text-decoration: none;
+            width: 300px;
+            border: none;
+            outline: none;
+            border-bottom: 2px solid #648BB8;
+            
+
+        }
+        .notif_l input[type="text"]{
+            text-decoration: none;
+            width: 300px;
+            border: none;
+            outline: none;
+            border-bottom: 2px solid #648BB8;
+            
+
+        }
+        .notif_lv{
+           
+            display: flex;
+            margin: 5px;
+            position: relative;
+            left:60%;
+            align-items: center;
+
+        }
+        .notif_lv p{
+            color: #648BB8;
+            font-size: 25px;
+            margin: 10px;
+        }
+        .notif_lv a{
+            text-decoration: none;
+            border: 2px solid #648BB8;
+            border-radius: 30px;
+            width: 100px;
+            padding: 10px;
+            font-size: 20px;
+            margin: 10px;
+            text-align: center;
+        }
+        .notif_lv i{
+            color: #648BB8;
+            font-size: 25px;
+        }
+        .new_prog a{
+            text-decoration: none;
+            color: white;
+            font-size: 20px;          
+        }
+        .exep{
+            color: rgb(99, 208, 21);
+            
+        }
+        .reg{
+            color: red;
+            
+        }
+        .response{
+            display: flex;
+            width: 300px;
+            border: 2px solid #648BB8;
+            padding: 35px;
+            border-radius: 50px;
+            margin: 60px;
+        }
+        .response p{
+            font-size: 25px;
+            text-align: center;
+        }
+
+       
+        .tow_right{
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            width: 20%;
+        }
+        .test{
+            height: 600px;
+            overflow: scroll;
+            overflow-x: hidden;
+            overflow-y: scroll;
+            
+        }
+        .add,.new_r,.exe{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 200px;
+            height: 80px;
+            flex-grow: 1;
+            background-color: #648BB8;
+            margin: 20px;
+            padding: 30px;
+            border-radius: 30px;
+        }
+        .exe a,i{
+            color: white;
+            text-decoration: none;
+
+        }
+        .new_r a{
+            color: white;
+            text-decoration: none;
+        }
+        .add a{
+            color: white;
+            text-decoration: none;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="all">
+        <div class="one">
+            <section class="one_left">
+                <div class="image">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+                <div class="name">
+                    <a href="#">المسجل العام</a>
+                </div>
+                <div class="logout">
+                    <a href="login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i></a> 
+                </div>
+                <div class="noti">
+                    <a href="#"> <i class="fa-regular fa-bell"></i></a> 
+                </div>
+                <div class="question">
+                    <i class="fa-solid fa-question"></i>
+                </div>
+                <div class="home">
+                   <a href="reg_gen.html"><i class="fa-solid fa-house"></i></a> 
+                </div>
+            </section>
+            <section class="one_right">
+                <div class="prg"><p>  الحالات </p></div>
+                <div class="logo"><img src="media/images.jpeg" alt=""></div>
+            </section>
+        </div>
+        <div class="tow_main">
+            <section class="tow_left">
+                <div class="notif">
+                    <p><input type="text"> :اسم البرنامج/القسم </p>
+                </div>
+                <div class="notif_l">
+                    <p><input type="text"> :المرحلة</p>
+                </div>
+                <div class="notif_lv">
+                    <i class="fa-regular fa-comment"></i>
+                    <a href="#" class="reg">رفض </a>
+                    <i class="fa-solid fa-minus"></i>
+                    <a href="#" class="exep">موافقة</a>
+                    <p>: المرحلة 1</p>
+                </div>
+                <div class="notif_lv">
+                    <i class="fa-regular fa-comment"></i>
+                    <a href="#" class="reg">رفض </a>
+                    <i class="fa-solid fa-minus"></i>
+                    <a href="#" class="exep">موافقة</a>
+                    <p>: المرحلة 2</p>
+                </div>
+                <div class="notif_lv">
+                    <i class="fa-regular fa-comment"></i>
+                    <a href="#" class="reg">رفض </a>
+                    <i class="fa-solid fa-minus"></i>
+                    <a href="#" class="exep">موافقة</a>
+                    <p>: المرحلة 3</p>
+                </div>
+                <div class="response">
+                    <p style="color: red;"> مرفوض /</p>
+                    <p style="color: rgb(99, 208, 21);"> موافقة /</p>
+                    <p style="color: rgb(33, 163, 233);"> قيد التنفيذ</p>
+                    
+                    
+                </div>
+            </section>
+            <section class="tow_right">
+                <div class="test">
+                <div class="add_req">
+                    <div class="add">
+                        <i class="fa-solid fa-plus"></i>
+                        <a href="#">اضافة طلب</a>
+                    </div>
+                </div>
+                <div class="add_req">
+                    <div class="new_r">
+                       <div><i class="fa-solid fa-chevron-left"></i></div> 
+                       <a href="#" style="color: rgba(255, 0, 0, 0.525);">جديد</a>
+                      <a href="#">اسم البرنامج</a>
+                    </div>
+                </div>
+                <div class="add_req">
+                    <div class="new_r">
+                       <div><i class="fa-solid fa-chevron-left"></i></div> 
+                       <a href="#" style="color: rgba(255, 0, 0, 0.525);">جديد</a>
+                      <a href="#">اسم القسم </a>
+                    </div>
+                </div>
+                <div class="add_req">
+                    <div class="exe">
+                        <i class="fa-solid fa-chevron-left"></i>
+                        <a href="#">اسم البرنامج</a>
+                    </div>
+                </div>
+                <div class="add_req">
+                    <div class="exe">
+                        <i class="fa-solid fa-chevron-left"></i>
+                        <a href="#">اسم القسم </a>
+                    </div>
+                </div>
+                <div class="add_req">
+                    <div class="exe">
+                        <i class="fa-solid fa-chevron-left"></i>
+                        <a href="#">اسم القسم </a>
+                    </div>
+                </div>
+               
+            </div>
+            </section>
+        </div>
+    </div>
+    
+</body>
+</html>

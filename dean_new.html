@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dean</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+
+        .all {
+            width: 100vw;
+            height: 100vh;
+            padding: 0;
+            margin: 0;
+        }
+
+        .one {
+            display: flex;
+            border-bottom: 2px solid #648BB8;
+        }
+
+        .one_left {
+            width: 80%;
+            height: 134px;
+            padding: 30px;
+            border-right: 2px solid #648BB8;
+            display: flex;
+        }
+
+        .image {
+            width: 50px;
+            height: 50px;
+            border: 2px solid #648BB8;
+            border-radius: 50%;
+            text-align: center;
+            background-color: white;
+
+
+        }
+
+        .image i {
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+        }
+
+        .name {
+            width: 200px;
+            height: 50px;
+            background-color: #648BB8;
+            border-radius: 30px;
+            margin-left: 20px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .name a {
+            text-decoration: none;
+            font-size: 25px;
+            padding: 30px;
+            color: white;
+
+
+        }
+
+        .logout i {
+
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+        }
+
+        .noti i {
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+            font-weight: 500px;
+        }
+
+        .question i {
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+            font-weight: 500px;
+
+        }
+
+        .home i {
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+            font-weight: 500px;
+        }
+
+        .one_right {
+            padding: 10px;
+            display: flex;
+            width: 20%;
+        }
+
+        .prg {
+            width: 60%;
+        }
+
+        .prg p {
+            font-size: 30px;
+            padding: 20px;
+            color: #648BB8;
+        }
+
+        .logo {
+            width: 40%;
+        }
+
+        .logo img {
+            height: 90px;
+            margin: 10px;
+        }
+
+        .tow_main {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .tow_left {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tow_left {
+            width: 80%;
+            border-right: 2px solid #648BB8;
+        }
+
+        .new {
+            display: flex;
+            flex-direction: row;
+            height: 80px;
+            align-items: center;
+        }
+
+        .new_prog {
+            width: 250px;
+            height: 60px;
+            position: relative;
+            left: 70%;
+            background-color: #648BB8;
+            border-radius: 20px;
+            margin: 20px;
+            padding: 20px 70px;
+        }
+
+        .new_prog a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+
+        .rename_dept {
+            width: 300px;
+            height: 60px;
+            position: relative;
+            left: 20%;
+            background-color: #648BB8;
+            border-radius: 20px;
+            margin: 20px;
+            padding: 20px 70px;
+        }
+
+
+        .rename_dept a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+
+        .new i {
+            font-size: 40px;
+            padding: 20px;
+            color: #648BB8;
+        }
+
+        .formm {
+            width: 98%;
+            height: 400px;
+            background-color: lightgray;
+            margin: 10px;
+            padding: 10px;
+            overflow-x: hidden;
+            overflow-y: scroll;
+            direction: rtl;
+        }
+
+        .bu {
+            display: flex;
+
+        }
+
+        .print {
+            flex-grow: 1;
+            padding: 10px;
+            width: 40px;
+            height: 80px;
+            background-color: #648BB8;
+            margin: 10px;
+            border-radius: 30px;
+
+
+        }
+
+        .bu a {
+            text-decoration: none;
+            color: white;
+            position: relative;
+            left: 60px;
+            font-size: 20px;
+        }
+
+        .bu i {
+            text-align: center;
+            color: white;
+            padding: 10px;
+            position: relative;
+            left: 70px;
+            font-size: 20px;
+        }
+
+        .tow_right {
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .test {
+            height: 600px;
+            overflow: scroll;
+            overflow-x: hidden;
+            overflow-y: scroll;
+
+        }
+
+        .add,
+        .new_r,
+        .exe {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 200px;
+            height: 80px;
+            flex-grow: 1;
+            background-color: #648BB8;
+            margin: 20px;
+            padding: 30px;
+            border-radius: 30px;
+        }
+
+        .exe a,
+        i {
+            color: white;
+            text-decoration: none;
+
+        }
+
+        .new_r a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .add a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .formm {
+            background-color: lightgray;
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.559);
+            border-radius: 10px;
+        }
+
+        .formlabel {
+            color: white;
+            margin-right: 20px;
+            margin-left: 20px;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #648BB8;
+            text-align: center;
+            width: 20%;
+            height: 50px;
+            border-radius: 20px;
+
+        }
+
+        .formminput {
+            margin-top: 10px;
+            border-radius: 8px;
+            background-color: rgba(240, 248, 255, 0.868);
+            border: none;
+            width: 80%;
+            text-align: right;
+            font-size: 20px;
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="all">
+        <div class="one">
+            <section class="one_left">
+                <div class="image">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+                <div class="name">
+                    <a href="#">عميد الكلية</a>
+                </div>
+                <div class="logout">
+                    <a href="login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+                </div>
+                <div class="noti">
+                    <a href="dean_noti_h.html"> <i class="fa-regular fa-bell"></i></a>                   
+                </div>
+                <div class="question">
+                    <i class="fa-solid fa-question"></i>
+                </div>
+                <div class="home">
+                    <a href="dean_new.html"><i class="fa-solid fa-house"></i></a>
+
+                </div>
+            </section>
+            <section class="one_right">
+                <div class="prg">
+                    <p>إدارة الطلبات</p>
+                </div>
+                <div class="logo"><img src="media/images.jpeg" alt=""></div>
+            </section>
+        </div>
+        <div class="tow_main">
+            <section class="tow_left">
+                <div class="new">
+                    <i class="fa-solid fa-check"></i>
+                    <div class="new_prog">
+                        <a href="dean_new.html">استحداث قسم</a>
+                    </div>
+                    <div class="rename_dept">
+                        <a href="dean_re.html">تعديل اسم الكلية/ قسم </a>
+                    </div>
+                </div>
+
+
+                <div class="formm">
+
+                    <div style="display: flex;">
+                        <label for="A" class="formlabel"> اسم القسم </label>
+                        <input type="text" id="A" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="B" class="formlabel"> الكلية </label>
+                        <input type="text" id="B" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="C" class="formlabel"> تاريخ تقديم الطلب </label>
+                        <input type="text" id="C" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="D" class="formlabel"> بيان علاقة القسم برسالة الجامعة وخطتها الاستراتيجية</label>
+                        <input type="text" id="D" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="E" class="formlabel"> مبررات استحداث القسم </label>
+                        <input type="text" id="E" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="F" class="formlabel"> نتاجات التعلم المستهدفة </label>
+                        <input type="text" id="F" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="G" class="formlabel"> البرامج الاكاديمية المنوي إنشاءها في القسم </label>
+                        <input type="text" id="G" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="H" class="formlabel"> الجدوى الاقتصادية والبحثية للقسم </label>
+                        <input type="text" id="H" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="I" class="formlabel"> الكوادر الاكاديمية والإدارية المطلوبة لاستحداث القسم </label>
+                        <input type="text" id="I" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="U" class="formlabel"> المرافق والمعدات والأجهزة المطلوبة لإستحداث القسم </label>
+                        <input type="text" id="U" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="J" class="formlabel"> جامعات عالمية يوجد فيها اقسام اكاديمية بنفس المسمى </label>
+                        <input type="text" id="J" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="K" class="formlabel"> إتفاقيات ومحادثات مشتركة مع جهات أخرى حول القسم </label>
+                        <input type="text" id="K" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="L" class="formlabel"> مدى تأثير القسم على غيره من الاقسام الإكاديمية بالجامعة
+                        </label>
+                        <input type="text" id="L" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="M" class="formlabel"> الاستشارات داخل الجامعة </label>
+                        <input type="text" id="M" class="formminput"
+                            placeholder="يرجى التزويد بما يثبت استشارة القائمين على استحداث القسم للجهات المعنية في الجامعة مثل مركز الاعتماد وضمان الجودة،وغيره...">
+                    </div>
+                </div>
+
+                <div class="bu">
+                    <div class="print" id="printButton">
+                        <div>
+                            <i class="fa-solid fa-print"></i>
+                        </div>
+                        <div>
+                            <a href="#" class="print"> طباعة</a>
+                        </div>
+                    </div>
+                    <div class="print">
+                        <div>
+                            <i class="fa-solid fa-pen"></i>
+                        </div>
+                        <div>
+                            <a href="#" class="print"> تعديل</a>
+                        </div>
+                    </div>
+                    <!-- <div class="print">
+                        <div>
+                            <i class="fa-solid fa-snowflake"></i>
+                        </div> 
+                         <div>
+                            <a href="#" class="print"> تجميد</a>
+                        </div>
+                    </div> -->
+                    <div class="print">
+                        <div>
+                            <i class="fa-solid fa-trash"></i>
+                        </div>
+                        <div>
+                            <a href="dean_new.html" class="print"> حذف</a>
+                        </div>
+                    </div>
+                    <div class="print">
+                        <div>
+                            <i class="fa-solid fa-file-circle-check"></i>
+                        </div>
+                        <div>
+                            <a href="dean_rec.html" class="print"> الحالة</a>
+                        </div>
+                    </div>
+                    <div class="print">
+                        <div>
+                            <i class="fa-solid fa-link"></i>
+                        </div>
+                        <div>
+                            <a href="#" class="print"> دليل</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="tow_right">
+                <div class="test">
+                    <div class="add_req">
+                        <div class="add">
+                            <i class="fa-solid fa-plus"></i>
+                            <a href="#">اضافة طلب</a>
+                        </div>
+                    </div>
+                    <div class="add_req">
+                        <div class="new_r">
+                            <div><i class="fa-solid fa-chevron-left"></i></div>
+                            <a href="#" style="color: rgba(255, 0, 0, 0.525);">جديد</a>
+                            <a href="#">اسم البرنامج</a>
+                        </div>
+                    </div>
+                    <div class="add_req">
+                        <div class="new_r">
+                            <div><i class="fa-solid fa-chevron-left"></i></div>
+                            <a href="#" style="color: rgba(255, 0, 0, 0.525);">جديد</a>
+                            <a href="#">اسم القسم </a>
+                        </div>
+                    </div>
+                    <div class="add_req">
+                        <div class="exe">
+                            <i class="fa-solid fa-chevron-left"></i>
+                            <a href="#">اسم البرنامج</a>
+                        </div>
+                    </div>
+                    <div class="add_req">
+                        <div class="exe">
+                            <i class="fa-solid fa-chevron-left"></i>
+                            <a href="#">اسم القسم </a>
+                        </div>
+                    </div>
+                    <div class="add_req">
+                        <div class="exe">
+                            <i class="fa-solid fa-chevron-left"></i>
+                            <a href="#">اسم القسم </a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // استدعاء العنصر <a>
+            const errorButton = document.getElementById("errorButton");
+
+            // تحميل الصوت
+            const errorSound = new Audio("media/error-3-125761.mp3"); // تأكد من وضع ملف الصوت في نفس المسار
+
+            // التحقق من تحميل الصوت
+            errorSound.addEventListener("error", () => {
+                console.error("تعذر تحميل ملف الصوت. تحقق من المسار!");
+            });
+
+            // إضافة حدث عند الضغط إذا كان العنصر موجودًا
+            if (errorButton) {
+                errorButton.addEventListener("click", (event) => {
+                    // منع الرابط من فتح الصفحة
+                    event.preventDefault();
+
+                    // تشغيل الصوت
+                    errorSound.play().catch((error) => {
+                        console.error("تعذر تشغيل الصوت:", error);
+                    });
+
+                    // عرض رسالة التأكيد
+                    const userConfirmation = confirm("هل أنت متأكد من حذف البرنامج؟");
+                    if (userConfirmation) {
+                        alert("تم حذف البرنامج بنجاح.");
+                        // هنا يمكنك إضافة كود الحذف أو إعادة توجيه الصفحة
+                        window.location.href = "head.html"; // إعادة توجيه للصفحة المطلوبة
+                    } else {
+                        alert("تم إلغاء الحذف.");
+                    }
+                });
+            } else {
+                console.error("العنصر errorButton غير موجود!");
+            }
+        });
+        
+    document.getElementById("printButton").addEventListener("click", (event) => {
+        event.preventDefault(); // منع السلوك الافتراضي للرابط
+        window.print(); // استدعاء نافذة الطباعة
+    });
+
+    </script>
+</body>
+
+</html>

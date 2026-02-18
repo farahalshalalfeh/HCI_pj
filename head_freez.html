@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>head of debt</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+
+        .all {
+            width: 100vw;
+            height: 100vh;
+            padding: 0;
+            margin: 0;
+        }
+
+        .one {
+            display: flex;
+            border-bottom: 2px solid #648BB8;
+        }
+
+        .one_left {
+            width: 80%;
+            height: 134px;
+            padding: 30px;
+            border-right: 2px solid #648BB8;
+            display: flex;
+        }
+
+        .image {
+            width: 50px;
+            height: 50px;
+            border: 2px solid #648BB8;
+            border-radius: 50%;
+            text-align: center;
+            background-color: white;
+
+
+        }
+
+        .image i {
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+        }
+
+        .name {
+            width: 200px;
+            height: 50px;
+            background-color: #648BB8;
+            border-radius: 30px;
+            margin-left: 20px;
+            padding: 10px;
+        }
+
+        .name a {
+            text-decoration: none;
+            font-size: 25px;
+            padding: 30px;
+            color: white;
+
+
+        }
+
+        .logout i {
+
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+        }
+
+        .noti i {
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+            font-weight: 500px;
+        }
+
+        .question i {
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+            font-weight: 500px;
+
+        }
+
+        .home i {
+            padding: 10px;
+            font-size: 25px;
+            color: #648BB8;
+            font-weight: 500px;
+        }
+
+        .one_right {
+            padding: 10px;
+            display: flex;
+            width: 20%;
+        }
+
+        .prg {
+            width: 60%;
+        }
+
+        .prg p {
+            font-size: 30px;
+            padding: 20px;
+            color: #648BB8;
+        }
+
+        .logo {
+            width: 40%;
+        }
+
+        .logo img {
+            height: 90px;
+            margin: 10px;
+        }
+
+        .tow_main {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .tow_left {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .tow_left {
+            width: 80%;
+            border-right: 2px solid #648BB8;
+        }
+
+        .new {
+            display: flex;
+            flex-direction: row;
+            height: 80px;
+            align-items: center;
+        }
+
+        .new_prog {
+            width: 250px;
+            height: 60px;
+            position: relative;
+            left: 70%;
+            background-color: #648BB8;
+            border-radius: 20px;
+            margin: 20px;
+            padding: 20px 70px;
+        }
+
+        .new_prog a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+
+        .rename_dept {
+            width: 250px;
+            height: 60px;
+            position: relative;
+            left: 25%;
+            background-color: #648BB8;
+            border-radius: 20px;
+            margin: 20px;
+            padding: 20px 70px;
+        }
+
+        .freez_prog {
+            width: 250px;
+            height: 60px;
+            position: relative;
+            right: 20%;
+            background-color: #648BB8;
+            border-radius: 20px;
+            margin: 20px;
+            padding: 20px 50px;
+        }
+
+        .freez_prog a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+
+        .rename_dept a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+
+        .new i {
+            font-size: 40px;
+            padding: 20px;
+            color: #648BB8;
+        }
+
+        .formm {
+            width: 98%;
+            height: 400px;
+            background-color: lightgray;
+            margin: 10px;
+            padding: 10px;
+            overflow-x: hidden;
+            overflow-y: scroll;
+            direction: rtl;
+        }
+
+        .bu {
+            display: flex;
+
+        }
+
+        .print {
+            flex-grow: 1;
+            padding: 10px;
+            width: 40px;
+            height: 80px;
+            background-color: #648BB8;
+            margin: 10px;
+            border-radius: 30px;
+
+
+        }
+
+        .bu a {
+            text-decoration: none;
+            color: white;
+            position: relative;
+            left: 60px;
+            font-size: 20px;
+        }
+
+        .bu i {
+            text-align: center;
+            color: white;
+            padding: 10px;
+            position: relative;
+            left: 70px;
+            font-size: 20px;
+        }
+
+        .tow_right {
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+        }
+        .test{
+            height: 600px;
+            overflow: scroll;
+            overflow-x: hidden;
+            overflow-y: scroll;
+            
+        }
+
+        .add,
+        .new_r,
+        .exe {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 200px;
+            height: 80px;
+            flex-grow: 1;
+            background-color: #648BB8;
+            margin: 20px;
+            padding: 30px;
+            border-radius: 30px;
+        }
+
+        .exe a,
+        i {
+            color: white;
+            text-decoration: none;
+
+        }
+
+        .new_r a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .add a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .formm {
+            background-color: lightgray;
+            box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.559);
+            border-radius: 10px;
+        }
+
+        .formlabel {
+            color: white;
+            margin-right: 20px;
+            margin-left: 20px;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #648BB8;
+            text-align: center;
+            width: 20%;
+            height: 50px;
+            border-radius: 20px;
+
+        }
+
+        .formminput {
+            margin-top: 10px;
+            border-radius: 8px;
+            background-color: rgba(240, 248, 255, 0.868);
+            border: none;
+            width: 80%;
+            text-align: right;
+            font-size: 20px;
+            outline: none;
+        }
+        .table1 {
+            margin-top: 10px;
+            width: 80%;
+            border: 2px solid #648BB8;
+            border-radius: 8px;
+            text-align: right;
+            background-color: rgba(240, 248, 255, 0.868);
+        }
+
+        .table1 th,
+        .table1 td {
+            padding: 7px;
+            border: 1px solid #648BB8;
+        }
+
+        .tableinput {
+
+            border-radius: 2px;
+            background-color: rgba(240, 248, 255, 0.868);
+            border: none;
+            border-color: #648BB8;
+            width: 100%;
+            outline: none;
+            text-align: right;
+
+        }
+
+        .inputradio {
+            color: white;
+            margin-right: 5px;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #648BB8;
+            text-align: center;
+            width: 2%;
+            height: 50px;
+            border-radius: 20px;
+        }
+        /* ستايل للمبررات */
+        .formminput-M{
+            margin-top: 10px;
+            border-radius: 8px;
+            background-color: rgba(240, 248, 255, 0.868);
+            border: none;
+            text-align: right;
+            font-size: 20px;
+            outline: none;
+            width: 100%;
+            height: 45px;
+            display: block;
+            margin-right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="all">
+        <div class="one">
+            <section class="one_left">
+                <div class="image">
+                    <i class="fa-regular fa-user"></i>
+                </div>
+                <div class="name">
+                    <a href="#">رئيس القسم</a>
+                </div>
+                <div class="logout">
+                    <a href="login.html"><i class="fa-solid fa-arrow-right-from-bracket"></i></a> 
+                </div>
+                <div class="noti">
+                    <i class="fa-regular fa-bell"></i>
+                </div>
+                <div class="question">
+                    <i class="fa-solid fa-question"></i>
+                </div>
+                <div class="home">
+                    <a href="head.html"><i class="fa-solid fa-house"></i></a> 
+                </div>
+            </section>
+            <section class="one_right">
+                <div class="prg">
+                    <p>إدارة الطلبات</p>
+                </div>
+                <div class="logo"><img src="media/images.jpeg" alt=""></div>
+            </section>
+        </div>
+        <div class="tow_main">
+            <section class="tow_left">
+                <div class="new">
+                    <i class="fa-solid fa-check"></i>
+                    <div class="new_prog">
+                        <a href="head.html">استحداث برنامج</a>
+                    </div>
+                    <div class="rename_dept">
+                        <a href="head_chaing.html">تعديل اسم القسم </a>
+                    </div>
+                    <div class="freez_prog">
+                        <a href="head_freez.html">تجميد /إلغاء برنامج </a>
+                    </div>
+                </div>
+
+
+                <div class="formm">
+
+                    <div style="display: flex;">
+                        <label for="A" class="formlabel"> اسم البرنامج </label>
+                        <input type="text" id="A" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="B" class="formlabel"> رقم البرنامج </label>
+                        <input type="text" id="B" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="C" class="formlabel"> اسم الجامعة </label>
+                        <input type="text" id="C" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="D" class="formlabel"> مستوى البرنامج </label>
+                        <input type="text" id="D" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="E" class="formlabel"> الدرجة العلمية للبرنامج </label>
+                        <input type="text" id="E" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="F" class="formlabel"> الكلية </label>
+                        <input type="text" id="F" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="G" class="formlabel"> القسم </label>
+                        <input type="text" id="G" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="H" class="formlabel"> مدة البرنامج </label>
+                        <input type="text" id="H" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="I" class="formlabel"> الساعات المعتمدة </label>
+                        <input type="text" id="I" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="J" class="formlabel"> تاريخ إستحداث البرنامج </label>
+                        <input type="text" id="J" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="K" class="formlabel"> الجهات المعتمدة للبرنامج </label>
+                        <input type="text" id="K" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="L" class="formlabel"> منسق البرنامج (الاسم, الوظيفة, معلومات الاتصال ) </label>
+                        <input type="text" id="L" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label class="formlabel" style="width: 19.5%;"> الإجراء المطلوب </label>
+                        <label for="radio1" class="inputradio" style="width: 6%;">تجميد البرنامج </label>
+                        <input type="radio" id="radio1" name="option" class="inputradio">
+                        <label for="radio2" class="inputradio" style="width: 6%;">إلغاء البرنامج</label>
+                        <input type="radio" id="radio2" name="option" class="inputradio">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="M" class="formlabel"> التوقيت </label>
+                        <input type="text" id="M" class="formminput" placeholder="متى سيتم تجميد أو إلغاءالبرنامج">
+                    </div>
+                    <div>
+                        <label for="N" class="formlabel" style="display: block; margin-bottom: 7px; width: 19%;">  مبررات إلغاء أو تجميد البرنامج :</label>
+                        <input type="text" id="N" class="formminput-M"  placeholder="يرجى بيان اسباب تجميد أو إلغاء البرنامج">
+                        <input type="text" id="N" class="formminput-M"  placeholder="يرجى توضيح الإستراتيجيات البديلة التي تم إتباعها قبل اللجوء إلى عملية التجميد أو الإلغاء. يرجى توضيح أسباب إلغاء البرنامج عوضاً عن تجميده. هل من الممكن تعديل البرنامج؟">
+                        <input type="text" id="N" class="formminput-M"  placeholder="هل تم استطلاع رأي جهات ذات علاقة بالبرنامج مثل وزارة العمل، والشركات الخاصة والحكومية عن حاجتهم لخريجين من البرنامج المُراد إلغاءه أو تجميده؟">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="O" class="formlabel"> وضّح الآلية التي أتبعت من قبل القسم أو الكلية لاتخاذ قرار إلغاء أو تجميد البرنامج </label>
+                        <input type="text" id="O" class="formminput">
+                    </div>
+                    <div style="display: flex;">
+                        <label for="P" class="formlabel"> في حالة البرامج المُجمدة: ما هي معايير إعادة تفعيل البرنامج؟ </label>
+                        <input type="text" id="P" class="formminput">
+                    </div>
+                    
+                    <div style="display: flex;">
+                        <label for="t1" class="formlabel"> مدى تأثير التجميد أو الإلغاء على ما يلي: </label>
+                        <table id="t1" class="table1">
+                            <tr>
+                                <th>أ. رسالة الكلية والجامعة وخطتهما الإستراتيجية</th>
+                                <td> <input type="text" class="tableinput"></td>
+                            </tr>
+                            <tr>
+                                <th>ب. الجهات الخارجية ذات العلاقة، المشاريع المجتمعية وجهات التدريب والتعليم</th>
+                                <td> <input type="text" class="tableinput"></td>
+                            </tr>
+                            <tr>
+                                <th>ج. البرامج الأخرى ( إذا كان هناك تأثير، يرجى ذكر المواد المشتركة مع البرامج الأخرى) </th>
+                                <td> <input type="text" class="tableinput"></td>
+                            </tr>
+                            <tr>
+                                <th>د. أعضاء الهيئة التدريسية الحاليين (الحاجة لهم,عبئهم الدراسي)</th>
+                                <td> <input type="text" class="tableinput"></td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div style="display: flex;">
+                        <label for="t2" class="formlabel"> الطلبة </label>
+                        <table id="t2" class="table1">
+                            <tr>
+                                <th>كم عدد الطلبة الجدد (سنة أولى) الذين التحقوا بالبرنامج على مدى السنوات الخمس الماضية؟</th>
+                                <td> <input type="text" class="tableinput"></td>
+                            </tr>
+                            <tr>
+                                <th>كم عدد الطلبة الحاليين في البرنامج </th>
+                                <td> <input type="text" class="tableinput"></td>
+                            </tr>
+                            <tr>
+                                <th>يرجى توضيح كيف سينهي هؤلاءالطلبة البرنامج</th>
+                                <td> <input type="text" class="tableinput"></td>
+                            </tr>
+                        </table>
+                    </div>
+                    <div style="display: flex;">
+                        <label class="formlabel" for="R" style="width: 19.5%; height: 70px;"> في حالة البرامج المُلغاة:هل هذا الإلغاء سيؤدي إلى إلغاء مواد دراسية؟  </label>
+                        <label for="radio3" class="inputradio" style="width: 6%;"> لا  </label>
+                        <input type="radio" id="radio3" name="option" class="inputradio">
+                        <label for="radio4" class="inputradio" style="width: 6%;"> نعم</label>
+                        <input type="radio" id="radio4" name="option" class="inputradio">
+                        <input type="text" id="radio5" class="formminput" style="display: block; margin-right: 5px;" placeholder="في حال كانت الإجابة نعم يرجى ذكر هذه المواد الدراسية(إسميا, ورقميا)">
+                    </div>
+
+                </div>
+
+
+                <div class="bu">
+                    <div class="print">
+                        <div>
+                            <i class="fa-solid fa-print"></i>
+                        </div>
+                        <div>
+                            <a href="#" class="print"> طباعة</a>
+                        </div>
+                    </div>
+                    <div class="print">
+                        <div>
+                            <i class="fa-solid fa-pen"></i>
+                        </div>
+                        <div>
+                            <a href="#" class="print"> تعديل</a>
+                        </div>
+                    </div>
+                    <!-- <div class="print">
+                        <div>
+                            <i class="fa-solid fa-snowflake"></i>
+                        </div> 
+                         <div>
+                            <a href="#" class="print"> تجميد</a>
+                        </div>
+                    </div> -->
+                    <div class="print">
+                        <div>
+                            <i class="fa-solid fa-trash"></i>
+                        </div>
+                        <div>
+                            <a href="head_freez.html" class="print"> حذف</a>
+                        </div>
+                    </div>
+                    <div class="print">
+                        <div>
+                            <i class="fa-solid fa-file-circle-check"></i>
+                        </div>
+                        <div>
+                            <a href="head_rec.html" class="print"> الحالة</a>
+                        </div>
+                    </div>
+                    <div class="print">
+                        <div>
+                            <i class="fa-solid fa-link"></i>
+                        </div>
+                        <div>
+                            <a href="#" class="print"> دليل</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="tow_right">
+                <div class="test">
+                    <div class="add_req">
+                        <div class="add">
+                            <i class="fa-solid fa-plus"></i>
+                            <a href="#">اضافة طلب</a>
+                        </div>
+                    </div>
+                    <div class="add_req">
+                        <div class="new_r">
+                            <div><i class="fa-solid fa-chevron-left"></i></div>
+                            <a href="#" style="color: rgba(255, 0, 0, 0.525);">جديد</a>
+                            <a href="#">اسم البرنامج</a>
+                        </div>
+                    </div>
+                    <div class="add_req">
+                        <div class="exe">
+                            <i class="fa-solid fa-chevron-left"></i>
+                            <a href="#">اسم البرنامج</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+
+</html>
